@@ -6,6 +6,15 @@ minimumReleaseAgeExclude:
   - '@slidev/client@52.19.0'
   - '@slidev/parser@52.19.0'
   - '@slidev/types@52.19.0'
+  - syncpack-darwin-arm64@15.5.0
+  - syncpack-darwin-x64@15.5.0
+  - syncpack-linux-arm64-musl@15.5.0
+  - syncpack-linux-arm64@15.5.0
+  - syncpack-linux-x64-musl@15.5.0
+  - syncpack-linux-x64@15.5.0
+  - syncpack-windows-arm64@15.5.0
+  - syncpack-windows-x64@15.5.0
+  - syncpack@15.5.0
 permissions:
   '@slidev/cli':
     skills: true

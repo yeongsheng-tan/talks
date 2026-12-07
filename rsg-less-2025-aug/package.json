@@ -4,9 +4,9 @@
   "private": true,
   "engines": {
     "node": ">=26 <27",
-    "pnpm": ">=12.25.1"
+    "pnpm": ">=12.27.0"
   },
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.27.0",
   "scripts": {
     "preinstall": "npx only-allow pnpm",
     "postinstall": "syncpack fix",
@@ -17,11 +17,11 @@
   "dependencies": {
     "@slidev/theme-default": "latest",
     "@slidev/theme-seriph": "latest",
-    "vue": "^3.5.46"
+    "vue": "^3.5.47"
   },
   "devDependencies": {
-    "@slidev/cli": "^53.2.0",
-    "playwright-chromium": "^1.65.1",
-    "syncpack": "^15.3.5"
+    "@slidev/cli": "^53.2.1",
+    "playwright-chromium": "^1.65.2",
+    "syncpack": "^15.5.0"
   }
 }
